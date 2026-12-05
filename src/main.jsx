@@ -27,7 +27,7 @@ const services = [
 ];
 const cities = [{name:'KERALA',zone:'Asia/Kolkata',suffix:'IST'},{name:'LONDON',zone:'Europe/London',suffix:'GMT'},{name:'NEW YORK',zone:'America/New_York',suffix:'ET'},{name:'TOKYO',zone:'Asia/Tokyo',suffix:'JST'},{name:'SYDNEY',zone:'Australia/Sydney',suffix:'AEST'}];
 const heroImages = [
-  {src:'/images/anas-working.webp',alt:'Anas working on a laptop'},
+  {src:'/images/anas-working-upright.webp',alt:'Anas working on a laptop'},
   {src:'/images/anas-workspace-wide.webp',alt:'Anas at his workspace'},
   {src:'/images/anas-presenting.jpg',alt:'Anas presenting a product to an audience'}
 ];
